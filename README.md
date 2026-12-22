@@ -14,7 +14,7 @@ Impact factors (IF) are 2025 values.
 | --- | --- | --- |
 | [ClinicalGated: gait video classification of adult spinal deformity](https://doi.org/10.1016/j.metrad.2026.100249) | Meta-Radiology, 2026 (IF 13.3) | [ClinicalGated_ASD_PyTorch](https://github.com/ChenKaiXuSan/ClinicalGated_ASD_PyTorch) |
 | [Clinical knowledge-guided attention for gait-based adult spinal deformity assessment](https://doi.org/10.1117/1.JMI.13.5.054002) | Journal of Medical Imaging, 2026 (IF 2.3) | [KnowledgeGuided-ASD_PyTorch](https://github.com/ChenKaiXuSan/KnowledgeGuided-ASD_PyTorch) |
-| [CanonFuse3D: calibration-free dual-view 3D pose estimation in skiing](https://openreview.net/forum?id=3wYSjU8saK) | MMSports 2026, ACM Multimedia Workshop (oral) | [skiing_dual2pose](https://github.com/ChenKaiXuSan/skiing_dual2pose) |
+| [CanonFuse3D: calibration-free dual-view 3D pose estimation in skiing](https://openreview.net/forum?id=3wYSjU8saK) | MMSports 2026, ACM Multimedia Workshop (oral) | [skiing_dual2pose](https://github.com/ChenKaiXuSan/skiing_dual2pose) (follow-up version) |
 | [FilterNet: filtered gait motion fusion for adult spinal deformity](https://doi.org/10.1109/ICEIC69189.2026.11386438) | ICEIC 2026 | [FilterNet_ASD_PyTorch](https://github.com/ChenKaiXuSan/FilterNet_ASD_PyTorch) |
 | [Feel What You See: linking visual heat cues and thermal feedback](https://doi.org/10.1145/3757373.3763768) | SIGGRAPH Asia 2025 Emerging Technologies | [Temp_Feedback](https://github.com/ChenKaiXuSan/Temp_Feedback) |
 | [PhaseMix: periodic motion fusion for adult spinal deformity](https://doi.org/10.1109/ACCESS.2024.3479165) | IEEE Access, 2024 (IF 4.2) | [Skeleton_ASD_PyTorch](https://github.com/ChenKaiXuSan/Skeleton_ASD_PyTorch) |
