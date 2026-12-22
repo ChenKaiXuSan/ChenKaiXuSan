@@ -1,72 +1,34 @@
-# About Me
+# Kaixu Chen (陈凯旭)
 
-```python
-from typing import Tuple, List, Dict
-import datetime
+Researcher at the [Center for Computational Sciences](https://www.ccs.tsukuba.ac.jp/eng/), University of Tsukuba, Japan. Ph.D. in Engineering, University of Tsukuba, 2025.
 
-class ChenKaiXu:
-    pass
+I work on computer vision for human motion: clinical gait analysis, 3D human pose estimation from multiple moving cameras, and sports analytics, with a focus on outdoor skiing.
 
-class Attributes(ChenKaiXu):
-    @property
-    def contact(self) -> Tuple[str, str, str]:
+[Website](https://chenkaixusan.github.io/blog/) · [Publications](https://chenkaixusan.github.io/blog/publications/) · [Google Scholar](https://scholar.google.com/citations?user=kpNboagAAAAJ) · [ORCID](https://orcid.org/0009-0003-8698-8899) · [LinkedIn](https://www.linkedin.com/in/chenkaixusan/) · [Email](mailto:chenkaixusan@gmail.com)
 
-        email    = "chenkaixusan@gmail.com"
-        google_scholar = "https://scholar.google.com/citations?user=kpNboagAAAAJ"
-        blog     = "https://chenkaixusan.github.io/blog/"
-        linkedin = "https://www.linkedin.com/in/chenkaixusan/"
+## Papers with Code
 
-        return email, google_scholar, blog, linkedin
+Impact factors (IF) are 2025 values.
 
-    @property
-    def life(self) -> Tuple[List[str], int]:
-        langs = ['Chinese', 'English', 'Japanese']
-        age   = datatime.datetime.now().year - 1996
+| Paper | Venue | Code |
+| --- | --- | --- |
+| [ClinicalGated: gait video classification of adult spinal deformity](https://doi.org/10.1016/j.metrad.2026.100249) | Meta-Radiology, 2026 (IF 13.3) | [ClinicalGated_ASD_PyTorch](https://github.com/ChenKaiXuSan/ClinicalGated_ASD_PyTorch) |
+| [Clinical knowledge-guided attention for gait-based adult spinal deformity assessment](https://doi.org/10.1117/1.JMI.13.5.054002) | Journal of Medical Imaging, 2026 (IF 2.3) | [KnowledgeGuided-ASD_PyTorch](https://github.com/ChenKaiXuSan/KnowledgeGuided-ASD_PyTorch) |
+| [CanonFuse3D: calibration-free dual-view 3D pose estimation in skiing](https://openreview.net/forum?id=3wYSjU8saK) | MMSports 2026, ACM Multimedia Workshop (oral) | [skiing_dual2pose](https://github.com/ChenKaiXuSan/skiing_dual2pose) |
+| [FilterNet: filtered gait motion fusion for adult spinal deformity](https://doi.org/10.1109/ICEIC69189.2026.11386438) | ICEIC 2026 | [FilterNet_ASD_PyTorch](https://github.com/ChenKaiXuSan/FilterNet_ASD_PyTorch) |
+| [Feel What You See: linking visual heat cues and thermal feedback](https://doi.org/10.1145/3757373.3763768) | SIGGRAPH Asia 2025 Emerging Technologies | [Temp_Feedback](https://github.com/ChenKaiXuSan/Temp_Feedback) |
+| [PhaseMix: periodic motion fusion for adult spinal deformity](https://doi.org/10.1109/ACCESS.2024.3479165) | IEEE Access, 2024 (IF 4.2) | [Skeleton_ASD_PyTorch](https://github.com/ChenKaiXuSan/Skeleton_ASD_PyTorch) |
+| [Two-stage video-based CNNs for adult spinal deformity classification](https://doi.org/10.3389/fnins.2023.1278584) | Frontiers in Neuroscience, 2023 (IF 4.0) | [Walk_Video_PyTorch](https://github.com/ChenKaiXuSan/Walk_Video_PyTorch) |
 
-        return langs, age
-
-    @property
-    def coding(self) -> Tuple[Dict[str, List[str]], List[str], List[str], Dict[str]]:
-        langs = {
-            'expert'      : ['python'],
-            'intermediate': ['jave', 'c++'],
-            'learning'    : ['c', 'c#', 'php']
-        }
-        specialities  = ['AI application engineering', 'web/app development']
-        research topic = ['AI', 'health care', 'deep learning']
-        ide           = ['vscode']
-        pc            = {
-            'MacOS': {
-                'macmini m1': {
-                    'processor': 'm1 | 8 cores',
-                    'ram'      : '16gb',
-                    'gpu'      : 'm1 | 8 cores'
-                },
-				'macbook pro': {
-					'processor': 'm5 | 10 cores',
-                    'ram'      : '24gb',
-                    'gpu'      : 'm5 | 10 cores'
-            },
-            'Windows': {
-                'custom': {
-                    'OS'       : 'Windows 11',
-                    'processor': 'AMD ryzen 7 5700X | 8 cores',
-                    'ram'      : '64gb 2400',
-                    'gpu'      : 'nvidia 3080'
-                }
-            }
-        }
-
-	return langs, specialities, research topic, ide, pc
-```
+## GitHub Stats
 
 <a href="https://github.com/anuraghazra/github-readme-stats">
   <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=chenkaixusan" />
 </a>
-<a href="https://github.com/anuraghazra/convoychat">
+<a href="https://github.com/anuraghazra/github-readme-stats">
   <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=chenkaixusan&layout=compact&langs_count=8&card_width=320" />
 </a>
 
-# Skills
+## Skills
 
 [![My Skills](https://skillicons.dev/icons?i=js,aws,bash,cs,cpp,django,docker,flask,git,github,linux,md,php,py,pytorch,qt,raspberrypi,vim,vscode,vue,)](https://skillicons.dev)
